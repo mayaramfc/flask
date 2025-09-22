@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre o Autor</title>
+    <style>
+        body { font-family: sans-serif; margin: 2em; }
+        ul { list-style: none; padding: 0; }
+        li { margin-bottom: 0.5em; }
+    </style>
+</head>
+<body>
+    <h1>Sobre o Autor</h1>
+
+    <h2>{{ nome }}</h2>
+
+    <h3>Formação Acadêmica</h3>
+    <ul>
+        {% for formacao in formacoes %}
+        <li><strong>{{ formacao.curso }}</strong>, {{ formacao.instituicao }}, {{ formacao.ano }}</li>
+        {% endfor %}
+    </ul>
+
+    <h3>Experiência Profissional</h3>
+    <ul>
+        {% for experiencia in experiencias %}
+        <li><strong>{{ experiencia.funcao }}</strong>, {{ experiencia.empresa }}, {{ experiencia.ano }}</li>
+        {% endfor %}
+    </ul>
+    
+    <a href="/index">Voltar ao Início</a>
+</body>
+</html>

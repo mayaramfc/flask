@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Área de Retângulo</title>
+    <style>
+        body { font-family: sans-serif; margin: 2em; }
+        form { background: #f4f4f4; padding: 1.5em; border-radius: 8px; max-width: 400px; }
+        label { display: block; margin-top: 1em; }
+        input { width: 100%; padding: 0.5em; margin-top: 0.5em; box-sizing: border-box; }
+        button { margin-top: 1.5em; padding: 0.7em 1.5em; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>Calculadora de Área de Retângulo</h1>
+    <p>
+        <strong>Problema:</strong> Crie uma aplicação que calcule a área de um retângulo a partir de sua base e altura.
+    </p>
+
+    <form action="/resultado" method="post">
+        <label for="base">Base:</label>
+        <input type="number" id="base" name="base" step="any" required>
+
+        <label for="altura">Altura:</label>
+        <input type="number" id="altura" name="altura" step="any" required>
+
+        <button type="submit">Calcular Área</button>
+    </form>
+    
+    <p><a href="/autor">Sobre o Autor</a></p>
+</body>
+</html>
